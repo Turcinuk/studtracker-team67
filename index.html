@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="СтудТрекер допомагає студентам тримати навчальні завдання та дедлайни в одному місці.">
+    <title>СтудТрекер — навчальні справи під контролем</title>
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="СтудТрекер — на головну">
+        <span class="brand-mark" aria-hidden="true">С</span>
+        <span>Студ<span class="brand-accent">Трекер</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Головна навігація">
+        <a href="#features">Можливості</a>
+        <a href="#how-it-works">Як це працює</a>
+        <a href="#team">Команда</a>
+      </nav>
+      <a class="button button-small" href="#preview">Переглянути макет</a>
+    </header>
+
+    <main id="home">
+      <section class="hero page-shell" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> Навчання без хаосу</p>
+          <h1 id="hero-title">Усі навчальні справи — <span>в одному місці</span></h1>
+          <p class="hero-lead">СтудТрекер допомагає бачити завдання з різних предметів, помічати близькі дедлайни й розуміти, що вже зроблено.</p>
+          <div class="hero-actions">
+            <a class="button" href="#preview">Подивитися приклад</a>
+            <a class="text-link" href="#how-it-works">Як це працює <span aria-hidden="true">→</span></a>
+          </div>
+          <p class="hero-note">Простий огляд завдань на кожен навчальний тиждень.</p>
+        </div>
+
+        <div class="preview-card" id="preview" aria-label="Приклад списку навчальних завдань">
+          <div class="preview-topline">
+            <div>
+              <p class="card-kicker">МІЙ НАВЧАЛЬНИЙ ТИЖДЕНЬ</p>
+              <h2>Найближчі завдання</h2>
+            </div>
+            <span class="avatar" aria-hidden="true">І</span>
+          </div>
+          <div class="week-summary">
+            <span>На цьому тижні</span>
+            <strong>4 завдання</strong>
+          </div>
+          <article class="task-row task-row-urgent">
+            <span class="task-icon" aria-hidden="true">⌘</span>
+            <div class="task-info">
+              <p class="task-course">Програмна інженерія</p>
+              <h3>Оформити звіт лабораторної</h3>
+              <p class="task-deadline">Дедлайн: завтра</p>
+            </div>
+            <span class="task-status status-progress">У процесі</span>
+          </article>
+          <article class="task-row">
+            <span class="task-icon task-icon-blue" aria-hidden="true">∑</span>
+            <div class="task-info">
+              <p class="task-course">Вища математика</p>
+              <h3>Розв’язати практичні задачі</h3>
+              <p class="task-deadline">Дедлайн: 16 грудня</p>
+            </div>
+            <span class="task-status status-todo">Не розпочато</span>
+          </article>
+          <article class="task-row">
+            <span class="task-icon task-icon-green" aria-hidden="true">✓</span>
+            <div class="task-info">
+              <p class="task-course">Англійська мова</p>
+              <h3>Підготувати коротку презентацію</h3>
+              <p class="task-deadline">Дедлайн: 18 грудня</p>
+            </div>
+            <span class="task-status status-done">Виконано</span>
+          </article>
+          <div class="preview-footer"><span class="mini-check">✓</span> Завдання впорядковані за дедлайном</div>
+        </div>
+      </section>
+
+      <section class="features section-shell" id="features" aria-labelledby="features-title">
+        <div class="section-heading">
+          <p class="eyebrow">Усе важливе — на виду</p>
+          <h2 id="features-title">Менше пошуків, більше ясності</h2>
+          <p>Навчальні завдання простіше планувати, коли зрозуміло, до якого предмета вони належать і скільки часу залишилося.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-symbol symbol-purple" aria-hidden="true">◷</span>
+            <h3>Дедлайни поруч</h3>
+            <p>Список розташований за датою, а близький термін помітно виділено.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-symbol symbol-blue" aria-hidden="true">▤</span>
+            <h3>Порядок за предметами</h3>
+            <p>Завдання згруповані за курсами, тож потрібну роботу легше знайти.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-symbol symbol-green" aria-hidden="true">✓</span>
+            <h3>Статус кожної справи</h3>
+            <p>Позначки показують, що ще попереду, над чим уже працюєш і що завершено.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="how-section" id="how-it-works" aria-labelledby="how-title">
+        <div class="section-shell how-layout">
+          <div>
+            <p class="eyebrow">Три зрозумілі кроки</p>
+            <h2 id="how-title">План навчання починається зі списку</h2>
+          </div>
+          <ol class="steps-list">
+            <li><span>01</span><div><h3>Додай завдання</h3><p>Вкажи назву, предмет і дату здачі.</p></div></li>
+            <li><span>02</span><div><h3>Перевір найближчі терміни</h3><p>Починай із того, що потрібно здати раніше.</p></div></li>
+            <li><span>03</span><div><h3>Оновлюй свій прогрес</h3><p>Позначай, що вже виконується або завершено.</p></div></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="team-strip section-shell" id="team" aria-label="Команда проєкту">
+        <div><p class="eyebrow">Навчальний проєкт</p><h2>Створює команда СтудТрекер-67</h2></div>
+        <p>Лаптєв Іван · Турчинюк Юрій · Соломончук Ілля</p>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contacts">
+      <a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true">С</span><span>Студ<span class="brand-accent">Трекер</span></span></a>
+      <p>Навчальні завдання під контролем.</p>
+      <span>Команда СтудТрекер-67 · 2026</span>
+    </footer>
+  </body>
+</html>
